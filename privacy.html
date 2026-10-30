@@ -1,32 +1,146 @@
-<!doctype html><html lang="en"><head><title>Flipworthy — Privacy Policy</title><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><style>
-:root{--bg:#0B0F0D;--card:#151D18;--line:#2E3E33;--ink:#EDF4EE;--muted:#8DA092;--accent:#8EB69B;--mint:#DAF1DE}
-*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 -apple-system,BlinkMacSystemFont,"Segoe UI",Inter,sans-serif}
-main{max-width:720px;margin:0 auto;padding:56px 24px 96px}header a{color:var(--accent);text-decoration:none;font-weight:600}
-h1{font-size:32px;margin:28px 0 6px}h2{font-size:18px;margin:36px 0 8px;color:var(--mint)}p,li{color:#C9D6CC}
-.sub{color:var(--muted);margin-top:0}.card{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:18px 20px;margin:18px 0}
-a{color:var(--accent)}footer{margin-top:56px;color:var(--muted);font-size:13px;border-top:1px solid var(--line);padding-top:18px}
-.nav{display:flex;gap:18px;flex-wrap:wrap;margin-top:10px;font-size:14px}</style></head><body><main><header><a href="index.html">Flipworthy</a><div class="nav"><a href="privacy.html">Privacy</a><a href="terms.html">Terms</a><a href="support.html">Support</a></div></header>
-<h1>Privacy Policy</h1><p class="sub">Effective 24 September 2026</p>
-<p>Flipworthy is built to keep your data on your phone. This page explains exactly what leaves it, and why.</p>
-<h2>Photos you scan</h2>
-<p>Before your first analysis, Flipworthy asks permission to send the photos you choose and any item text or codes through our server to Google's Gemini API. These services identify items, estimate resale prices and draft listings. You can decline or turn this permission off in Settings and continue to view saved inventory.</p>
-<p>Requests use encrypted connections. <strong>Our application server does not store your photos.</strong> Photos and item text are processed for the request; Google's API terms govern its processing and retention. Saved copies of photos in Flipworthy remain on your device.</p>
-<h2>Your inventory</h2>
-<p>Scan history, listings, prices, costs and profit figures, sourcing trips and any mileage you log are stored only on your device. We cannot see them. Deleting the app deletes them. Exports you create (for example a tax-year spreadsheet) are shared only where you choose to send them.</p>
-<h2>Reminders</h2>
-<p>If you turn reminders on, Flipworthy schedules notifications on your device, for example when drafts have sat unlisted for a while. They are worked out on your phone from your inventory; nothing about them is sent to us.</p>
-<h2>A device identifier</h2>
-<p>Flipworthy generates a random identifier and keeps it in your device's secure Keychain. It is sent with each scan so we can enforce the free-scan limit and protect the service from abuse. It is not linked to your name, email or Apple ID, and it is not used for advertising or tracking.</p>
-<h2>Services that identify and price an item</h2>
-<p>To recognise an item and find comparable listings, our server sends a short text description of it (brand, model, title, a barcode you scanned, or a name you corrected) to these services. None of them receive your photos, your device identifier, or anything about you.</p>
-<ul><li><strong>eBay</strong> (Browse API) for current asking prices on live listings. These are shown as evidence beside the AI estimate; the "sold" button opens eBay's own site.</li><li><strong>Discogs</strong> for pressing details on records (identification only; we do not show Discogs marketplace prices).</li><li><strong>Open Library</strong> for book details from an ISBN.</li><li><strong>Frankfurter</strong> (European Central Bank rates) for currency conversion. It receives only currency codes.</li></ul>
-<p>Our server runs on Supabase, which keeps operational request logs needed to operate and secure the service. These include IP address, approximate location derived from that address (such as city or region), request time, network and device/client information, and response status and timing. Flipworthy does not request GPS or precise location access. Our application logs record failure stages and status codes rather than photos, item text, transaction tokens or raw provider error responses. We retain scan counts and free-scan reservations against the random device identifier to enforce allowances and refund failed free analyses. These usage records do not contain your photos or inventory.</p>
-<h2>Subscriptions</h2>
-<p>Apple handles payment. To check Pro access, the app sends an Apple-signed transaction to our server. This includes transaction identifiers, the subscription product and expiry information. We verify Apple's signature and subscription details; we do not keep a customer purchase ledger or receive your card or bank details. Manage or cancel your subscription in Apple Account settings.</p>
-<h2>What we don't do</h2>
-<ul><li>No account or sign-in is required.</li><li>No analytics SDKs, no advertising SDKs, no tracking across apps or websites.</li><li>We do not sell personal data or share it for advertising. The service providers described above process the information needed to operate the app.</li></ul>
-<h2>Accuracy</h2>
-<p>Identifications and price estimates are generated by an AI model and may be wrong. They are estimates to help you research, not guarantees of value or authenticity. Always verify against real sold listings before pricing a high-value item.</p>
-<h2>Who Flipworthy is for</h2><p>Flipworthy is intended for adult resellers aged 18 and over. It is not intended for anyone under 18, and we do not knowingly collect personal data from them.</p>
-<h2>Changes and contact</h2><p>If this policy changes we will update this page and the effective date. Questions: <a href="mailto:alder.lips@gmail.com">alder.lips@gmail.com</a>.</p>
-<footer>© 2026 AlderSoft · Flipworthy is not affiliated with eBay, Poshmark, Mercari, Depop or Vinted. Marketplace names are used only to describe where you can sell. Record details: data provided by <a href="https://www.discogs.com">Discogs</a>. Flipworthy is not affiliated with, sponsored or endorsed by Discogs. Discogs is a trademark of Zink Media, LLC.</footer></main></body></html>
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Flipworthy: Privacy Policy</title>
+  <meta name="description" content="How Flipworthy handles your data: what leaves your phone, why, and what stays on it. Effective 17 October 2026.">
+  <meta name="color-scheme" content="dark">
+  <meta name="theme-color" content="#0E0E10">
+  <meta name="apple-itunes-app" content="app-id=6805122398">
+  <link rel="canonical" href="https://alderlips.github.io/fliplens-site/privacy.html">
+  <link rel="icon" type="image/png" sizes="32x32" href="assets/favicon-32.png">
+  <link rel="icon" type="image/png" sizes="16x16" href="assets/favicon-16.png">
+  <link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
+
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Flipworthy">
+  <meta property="og:title" content="Flipworthy: Privacy Policy">
+  <meta property="og:description" content="How Flipworthy handles your data: what leaves your phone, why, and what stays on it. Effective 17 October 2026.">
+  <meta property="og:url" content="https://alderlips.github.io/fliplens-site/privacy.html">
+  <meta property="og:image" content="https://alderlips.github.io/fliplens-site/assets/og.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="Flipworthy: Flip or skip? Get the call in one scan. A phone shows a buy-or-skip result.">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Flipworthy: Privacy Policy">
+  <meta name="twitter:description" content="How Flipworthy handles your data: what leaves your phone, why, and what stays on it. Effective 17 October 2026.">
+  <meta name="twitter:image" content="https://alderlips.github.io/fliplens-site/assets/og.png">
+  <meta name="twitter:image:alt" content="Flipworthy: Flip or skip? Get the call in one scan. A phone shows a buy-or-skip result.">
+
+  <link rel="stylesheet" href="assets/site.css">
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+
+  <header class="site-header">
+    <div class="wrap">
+      <a class="brand" href="./" aria-label="Flipworthy home">
+        <img src="assets/icon-96.png" width="36" height="36" alt="Flipworthy app icon">
+        <span>Flipworthy</span>
+      </a>
+      <nav class="site-nav" aria-label="Site">
+        <a href="support.html">Support</a>
+        <a href="privacy.html" aria-current="page">Privacy</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+    <div class="wrap doc">
+      <h1>Privacy Policy</h1>
+      <p class="effective">Effective 17 October 2026</p>
+
+      <div class="doc-grid">
+        <p class="intro">Flipworthy is built to keep your data on your phone. This page explains exactly what leaves it, and why.</p>
+
+        <nav class="toc" aria-label="Contents">
+          <h2>Contents</h2>
+          <ol>
+            <li><a href="#photos-you-scan">Photos you scan</a></li>
+            <li><a href="#your-inventory">Your inventory</a></li>
+            <li><a href="#reminders">Reminders</a></li>
+            <li><a href="#device-identifier">A device identifier</a></li>
+            <li><a href="#where-you-found-flipworthy">Where you found Flipworthy</a></li>
+            <li><a href="#services">Services that identify and price an item</a></li>
+            <li><a href="#subscriptions">Subscriptions</a></li>
+            <li><a href="#what-we-dont-do">What we don't do</a></li>
+            <li><a href="#accuracy">Accuracy</a></li>
+            <li><a href="#who-flipworthy-is-for">Who Flipworthy is for</a></li>
+            <li><a href="#changes-and-contact">Changes and contact</a></li>
+          </ol>
+        </nav>
+
+        <div class="doc-body">
+          <h2 id="photos-you-scan">Photos you scan</h2>
+          <p>Before your first analysis, Flipworthy asks permission to send the photos you choose and any item text or codes through our server to Google's Gemini API. These services identify items, estimate resale prices and draft listings. You can decline or turn this permission off in Settings and continue to view saved inventory.</p>
+          <p>Requests use encrypted connections. <strong>Our application server does not store your photos.</strong> Photos and item text are processed for the request; Google's API terms govern its processing and retention. Saved copies of photos in Flipworthy remain on your device.</p>
+
+          <h2 id="your-inventory">Your inventory</h2>
+          <p>Scan history, listings, prices, costs and profit figures, sourcing trips and any mileage you log are stored only on your device. We cannot see them. Deleting the app deletes them. Exports you create (for example a tax-year spreadsheet) are shared only where you choose to send them.</p>
+
+          <h2 id="reminders">Reminders</h2>
+          <p>If you turn reminders on, Flipworthy schedules notifications on your device, for example when drafts have sat unlisted for a while, or two days before a free trial renews if you asked for that reminder when you started it. They are worked out on your phone from your inventory or your purchase; nothing about them is sent to us.</p>
+
+          <h2 id="device-identifier">A device identifier</h2>
+          <p>Flipworthy generates a random identifier and keeps it in your device's secure Keychain. It is sent with each scan so we can enforce the free-scan limit and protect the service from abuse. When you subscribe, the app also gives it to Apple as the purchase's app account token, so the subscription records Apple sends us (see Subscriptions) can be matched to your device. It is not linked to your name, email or Apple ID, and it is not used for advertising or tracking.</p>
+
+          <h2 id="where-you-found-flipworthy">Where you found Flipworthy</h2>
+          <p>After your first results, Flipworthy may ask one optional question: where you found the app, for example TikTok, Reddit or a friend. If you answer, the answer is stored with the random device identifier so we can tell which places bring people to the app. You can close the question instead, and it is not asked again.</p>
+
+          <h2 id="services">Services that identify and price an item</h2>
+          <p>To recognise an item and find comparable listings, our server sends a short text description of it (brand, model, title, a barcode you scanned, or a name you corrected) to these services. None of them receive your photos, your device identifier, or anything about you.</p>
+          <ul>
+            <li><strong>eBay</strong> (Browse API) for current asking prices on live listings. These are shown as evidence beside the AI estimate; the "sold" button opens eBay's own site.</li>
+            <li><strong>Discogs</strong> for pressing details on records (identification only; we do not show Discogs marketplace prices).</li>
+            <li><strong>Open Library</strong> for book details from an ISBN.</li>
+            <li><strong>Frankfurter</strong> (European Central Bank rates) for currency conversion. It receives only currency codes.</li>
+          </ul>
+          <p>Our server runs on Supabase, which keeps operational request logs needed to operate and secure the service. These include IP address, approximate location derived from that address (such as city or region), request time, network and device/client information, and response status and timing. Flipworthy does not request GPS or precise location access. Our application logs record failure stages and status codes rather than photos, item text, transaction tokens or raw provider error responses. We retain scan counts, free-scan reservations and a few dates (your last scan, when your free scans ran out, your first scan with Pro) against the random device identifier, to enforce allowances, refund failed free analyses and understand how the app is used. These usage records do not contain your photos or inventory.</p>
+
+          <h2 id="subscriptions">Subscriptions</h2>
+          <p>Apple handles payment. To check Pro access, the app sends an Apple-signed transaction to our server. This includes transaction identifiers, the subscription product and expiry information. We verify Apple's signature and subscription details. Apple also notifies our server when a subscription starts, renews, changes, is refunded or ends. We keep those notifications (transaction identifiers, the product and any offer, price and currency, dates, and the app account token described above) to understand how trials and subscriptions go and to help if you contact us. We never receive your card or bank details, your name or your email. Manage or cancel your subscription in Apple Account settings.</p>
+
+          <h2 id="what-we-dont-do">What we don't do</h2>
+          <ul>
+            <li>No account or sign-in is required.</li>
+            <li>No analytics SDKs, no advertising SDKs, no tracking across apps or websites.</li>
+            <li>We do not sell personal data or share it for advertising. The service providers described above process the information needed to operate the app.</li>
+          </ul>
+
+          <h2 id="accuracy">Accuracy</h2>
+          <p>Identifications and price estimates are generated by an AI model and may be wrong. They are estimates to help you research, not guarantees of value or authenticity. Always verify against real sold listings before pricing a high-value item.</p>
+
+          <h2 id="who-flipworthy-is-for">Who Flipworthy is for</h2>
+          <p>Flipworthy is intended for adult resellers aged 18 and over. It is not intended for anyone under 18, and we do not knowingly collect personal data from them.</p>
+
+          <h2 id="changes-and-contact">Changes and contact</h2>
+          <p>If this policy changes we will update this page and the effective date. Questions: <a href="mailto:alder.lips@gmail.com">alder.lips@gmail.com</a>.</p>
+        </div>
+      </div>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap">
+      <div class="foot-top">
+        <a class="brand" href="./" aria-label="Flipworthy home">
+          <img src="assets/icon-96.png" width="36" height="36" loading="lazy" decoding="async" alt="Flipworthy app icon">
+          <span>Flipworthy</span>
+        </a>
+        <nav class="foot-nav" aria-label="Footer">
+          <a href="privacy.html">Privacy</a>
+          <a href="terms.html">Terms</a>
+          <a href="support.html">Support</a>
+          <a href="mailto:alder.lips@gmail.com">alder.lips@gmail.com</a>
+        </nav>
+      </div>
+      <p class="fine">Flipworthy is not affiliated with eBay, Poshmark, Mercari, Depop or Vinted. Marketplace names are used only to describe where you can sell. Flipworthy is not affiliated with, sponsored or endorsed by Discogs. Discogs is a trademark of Zink Media, LLC.</p>
+      <div class="foot-meta">
+        <a href="https://www.discogs.com" rel="noopener">Data provided by Discogs</a>
+        <span class="fine">© 2026 AlderSoft</span>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>

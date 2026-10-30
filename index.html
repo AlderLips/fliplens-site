@@ -1,12 +1,316 @@
-<!doctype html><html lang="en"><head><title>Flipworthy</title><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><style>
-:root{--bg:#0B0F0D;--card:#151D18;--line:#2E3E33;--ink:#EDF4EE;--muted:#8DA092;--accent:#8EB69B;--mint:#DAF1DE}
-*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 -apple-system,BlinkMacSystemFont,"Segoe UI",Inter,sans-serif}
-main{max-width:720px;margin:0 auto;padding:56px 24px 96px}header a{color:var(--accent);text-decoration:none;font-weight:600}
-h1{font-size:32px;margin:28px 0 6px}h2{font-size:18px;margin:36px 0 8px;color:var(--mint)}p,li{color:#C9D6CC}
-.sub{color:var(--muted);margin-top:0}.card{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:18px 20px;margin:18px 0}
-a{color:var(--accent)}footer{margin-top:56px;color:var(--muted);font-size:13px;border-top:1px solid var(--line);padding-top:18px}
-.nav{display:flex;gap:18px;flex-wrap:wrap;margin-top:10px;font-size:14px}</style></head><body><main><header><a href="index.html">Flipworthy</a><div class="nav"><a href="privacy.html">Privacy</a><a href="terms.html">Terms</a><a href="support.html">Support</a></div></header>
-<h1>Flipworthy</h1><p class="sub">Snap a secondhand item. Get a price, a listing, and your real profit after fees.</p>
-<div class="card"><p>Flipworthy identifies an item from your photos, estimates what it resells for, writes a ready-to-post listing, and keeps a private inventory with the profit math done right — marketplace fees included.</p></div>
-<p><a href="privacy.html">Privacy policy</a> · <a href="terms.html">Terms of use</a> · <a href="support.html">Support</a></p>
-<footer>© 2026 AlderSoft · Flipworthy is not affiliated with eBay, Poshmark, Mercari, Depop or Vinted. Marketplace names are used only to describe where you can sell. Record details: data provided by <a href="https://www.discogs.com">Discogs</a>. Flipworthy is not affiliated with, sponsored or endorsed by Discogs. Discogs is a trademark of Zink Media, LLC.</footer></main></body></html>
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Flipworthy: Resale Scanner for iPhone</title>
+  <meta name="description" content="Flip or skip? Snap a thrift find for an AI estimate, live eBay listings to compare and a buy-or-skip call. Try three analyses free, without an account.">
+  <meta name="color-scheme" content="dark">
+  <meta name="theme-color" content="#0E0E10">
+  <meta name="apple-itunes-app" content="app-id=6805122398">
+  <link rel="canonical" href="https://alderlips.github.io/fliplens-site/">
+  <link rel="icon" type="image/png" sizes="32x32" href="assets/favicon-32.png">
+  <link rel="icon" type="image/png" sizes="16x16" href="assets/favicon-16.png">
+  <link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
+
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Flipworthy">
+  <meta property="og:title" content="Flipworthy: Flip or skip? Get the call in one scan.">
+  <meta property="og:description" content="Snap a thrift find for an AI estimate, live eBay listings to compare and a buy-or-skip call. Try three analyses free, without an account.">
+  <meta property="og:url" content="https://alderlips.github.io/fliplens-site/">
+  <meta property="og:image" content="https://alderlips.github.io/fliplens-site/assets/og.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="Flipworthy: Flip or skip? Get the call in one scan. A phone shows a buy-or-skip result.">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Flipworthy: Flip or skip? Get the call in one scan.">
+  <meta name="twitter:description" content="Snap a thrift find for an AI estimate, live eBay listings to compare and a buy-or-skip call. Try three analyses free, without an account.">
+  <meta name="twitter:image" content="https://alderlips.github.io/fliplens-site/assets/og.png">
+  <meta name="twitter:image:alt" content="Flipworthy: Flip or skip? Get the call in one scan. A phone shows a buy-or-skip result.">
+
+  <link rel="stylesheet" href="assets/site.css">
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+
+  <header class="site-header">
+    <div class="wrap">
+      <a class="brand" href="./" aria-label="Flipworthy home">
+        <img src="assets/icon-96.png" width="36" height="36" alt="Flipworthy app icon">
+        <span>Flipworthy</span>
+      </a>
+      <nav class="site-nav" aria-label="Site">
+        <a href="support.html">Support</a>
+        <a href="privacy.html">Privacy</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+
+    <section class="hero">
+      <div class="wrap hero-grid">
+        <div class="hero-copy">
+          <p class="eyebrow">Resale scanner for iPhone</p>
+          <h1><span class="line">Flip or <span class="mint">skip?</span></span> <span class="line">Get the call in one scan.</span></h1>
+          <p class="lead">Snap a thrift find and get its name, an AI estimate, live eBay listings to compare and a <span class="nw">buy-or-skip</span> call from the price tag in your photo.</p>
+          <div class="cta-row">
+            <a class="badge" href="https://apps.apple.com/app/id6805122398" rel="noopener"><img src="assets/app-store-badge.svg" width="168" height="56" alt="Download on the App Store"></a>
+            <p class="cta-note">Three free analyses. No account.</p>
+          </div>
+        </div>
+        <figure class="stage">
+          <div class="phone"><div class="screen"><img src="assets/screens/01-buy.webp" srcset="assets/screens/01-buy.webp 660w, assets/screens/01-buy-990.webp 990w" sizes="(min-width: 1200px) 325px, 287px" width="660" height="1434" fetchpriority="high" alt="Flipworthy's buy-or-skip card for Levi's 501 Original Fit jeans: the most to pay, the profit at the low end after fees and a buy verdict, above live eBay listings to compare."></div></div>
+        </figure>
+      </div>
+    </section>
+
+    <section class="section" id="how">
+      <div class="wrap">
+        <div class="section-head">
+          <h2>How it <span class="mint">works</span></h2>
+          <p class="lead">Built for thrift stores, estate sales, garage sales and flea markets, including vintage and antique finds.</p>
+        </div>
+        <ol class="steps">
+          <li>
+            <h3>Snap it</h3>
+            <p>Photo, barcode, ISBN or typed name.</p>
+          </li>
+          <li>
+            <h3>Compare</h3>
+            <p>An AI estimate and a resale range, plus live eBay listings to compare.</p>
+          </li>
+          <li>
+            <h3>Get the call</h3>
+            <p>The price on the tag, or one you type, becomes the most you should pay and your estimated profit after fees. Then draft a listing to copy into your marketplace app.</p>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    <section class="section" id="features">
+      <div class="wrap">
+
+        <div class="group">
+          <h2>What you get from every <span class="mint">scan</span></h2>
+
+          <article class="feature">
+            <div class="copy">
+              <h3>Snap a thrift find. Get an <span class="mint">AI estimate</span>.</h3>
+              <p>Up to four photos: front, back, tag and flaws. You get the item's name, an AI estimate and a resale range, with the reasoning shown.</p>
+            </div>
+            <figure class="stage">
+              <div class="phone"><div class="screen"><img src="assets/screens/02-result.webp" width="660" height="1434" loading="lazy" decoding="async" alt="Flipworthy result for a pair of Levi's 501 jeans: an AI estimate with a price range, 23 live eBay listings to compare and a Fix the name link."></div></div>
+            </figure>
+          </article>
+
+          <article class="feature feature--flip">
+            <div class="copy">
+              <h3>See <span class="mint">live eBay listings</span> to compare</h3>
+              <p>Current asking prices with photos, plus one tap to open eBay and look for yourself.</p>
+              <p class="aside">Asking prices are what sellers ask, not what items sell for.</p>
+            </div>
+            <figure class="stage">
+              <div class="phone"><div class="screen"><img src="assets/screens/03-comps.webp" width="660" height="1434" loading="lazy" decoding="async" alt="A list of live eBay listings for Levi's 501 jeans, each with a photo and an asking price, above a button that opens the search on eBay."></div></div>
+            </figure>
+          </article>
+
+          <article class="feature">
+            <div class="copy">
+              <h3>Wrong item? Fix the name in <span class="mint">seconds</span></h3>
+              <p>Fix the name and re-check without spending a scan. Pro includes name fixes.</p>
+            </div>
+            <figure class="stage">
+              <div class="phone"><div class="screen"><img src="assets/screens/05-fixname.webp" width="660" height="1434" loading="lazy" decoding="async" alt="The Fix the name sheet in Flipworthy: a text field holding the corrected item name, a Re-check button and the keyboard."></div></div>
+            </figure>
+          </article>
+        </div>
+
+        <div class="group">
+          <h2>Keep the money <span class="mint">straight</span></h2>
+
+          <article class="feature feature--flip">
+            <div class="copy">
+              <h3>See your <span class="mint">profit</span> after fees</h3>
+              <p>Estimated fees for eBay, Poshmark, Mercari and Depop presets, or enter your own total fee. Add what you paid, postage, packaging and repairs to see profit, margin and break-even.</p>
+            </div>
+            <figure class="stage">
+              <div class="phone"><div class="screen"><img src="assets/screens/04-profit.webp" width="660" height="1434" loading="lazy" decoding="async" alt="The profit breakdown for a Levi's 501 sale: sale price, eBay fee, postage and what you paid, with estimated profit, margin and break-even."></div></div>
+            </figure>
+          </article>
+
+          <article class="feature">
+            <div class="copy">
+              <h3>Track every flip and your <span class="mint">monthly profit</span></h3>
+              <p>Inventory for drafts, listed and sold items, with monthly profit, spending and sales. Optional reminders for drafts that sit unlisted.</p>
+            </div>
+            <figure class="stage">
+              <div class="phone"><div class="screen"><img src="assets/screens/08-inventory.webp" width="660" height="1434" loading="lazy" decoding="async" alt="Flipworthy inventory showing this month's profit, spending and sales, with filter chips for drafts, listed and sold items above a list of items."></div></div>
+            </figure>
+          </article>
+
+          <article class="feature feature--flip">
+            <div class="copy">
+              <h3>Share a find in <span class="mint">one tap</span></h3>
+              <p>Share a find as a story card with a link back to the app.</p>
+            </div>
+            <figure class="stage">
+              <div class="phone"><div class="screen"><img src="assets/screens/10-share-viewer.webp" width="660" height="1434" loading="lazy" decoding="async" alt="A share story card for Levi's 501 jeans: the photo, an AI estimate with its range, a buy verdict and a QR code, above a Share button."></div></div>
+            </figure>
+          </article>
+        </div>
+
+      </div>
+    </section>
+
+    <section class="section" id="pro">
+      <div class="wrap">
+        <div class="section-head">
+          <h2>Flipworthy <span class="mint">Pro</span></h2>
+          <p class="lead">Up to 60 analyses a day, plus Reseller Books, Sourcing trips, Haul mode and name fixes.</p>
+        </div>
+        <div class="pro-grid">
+
+          <article class="pro-card">
+            <div class="copy">
+              <span class="pill"><i aria-hidden="true"></i>PRO</span>
+              <h3>Scan a shelf. Shortlist the <span class="mint">finds</span>.</h3>
+              <p>Sourcing trips: scan a shelf and keep a running basket with spend and projected profit.</p>
+            </div>
+            <figure class="stage">
+              <div class="phone"><div class="screen"><img src="assets/screens/06-shelf.webp" width="660" height="1434" loading="lazy" decoding="async" alt="Sourcing results for a photographed shelf: five items spotted, each with a resale range, a pay-up-to price and a buy, skip or tight verdict, plus Save as draft and Add to trip buttons."></div></div>
+            </figure>
+          </article>
+
+          <article class="pro-card">
+            <div class="copy">
+              <span class="pill"><i aria-hidden="true"></i>PRO</span>
+              <h3>Haul mode: one photo, <span class="mint">priced drafts</span></h3>
+              <p>One photo and a receipt total become priced drafts.</p>
+            </div>
+            <figure class="stage">
+              <div class="phone"><div class="screen"><img src="assets/screens/07-haul.webp" width="660" height="1434" loading="lazy" decoding="async" alt="Haul mode results: one photo and a receipt total split into priced drafts for a Levi's jeans, a leather bag and a casserole dish, with a Save all as drafts button."></div></div>
+            </figure>
+          </article>
+
+          <article class="pro-card">
+            <div class="copy">
+              <span class="pill"><i aria-hidden="true"></i>PRO</span>
+              <h3>Tax-year records, <span class="mint">profit by marketplace</span></h3>
+              <p>Reseller Books: tax-year CSV export, yearly and <span class="nw">per-marketplace</span> profit, stock on hand and a mileage log. Records for your accountant, not tax advice.</p>
+            </div>
+            <figure class="stage">
+              <div class="phone"><div class="screen"><img src="assets/screens/09-books.webp" width="660" height="1434" loading="lazy" decoding="async" alt="Reseller Books for tax year 2026: net profit, receipts, items sold and margin, with a profit and loss breakdown and profit by marketplace."></div></div>
+            </figure>
+          </article>
+
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="compare">
+      <div class="wrap">
+        <div class="section-head">
+          <h2>Free vs <span class="mint">Pro</span></h2>
+          <p class="lead">Try three analyses free, without an account.</p>
+        </div>
+        <div class="compare">
+          <table>
+            <caption class="sr-only">What Free and Pro include</caption>
+            <thead>
+              <tr>
+                <th scope="col"><span class="sr-only">Feature</span></th>
+                <th scope="col">Free</th>
+                <th scope="col"><span class="pill"><i aria-hidden="true"></i>PRO</span></th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr><th scope="row">Analyses</th><td>Three free</td><td>Up to 60 a day</td></tr>
+              <tr><th scope="row">AI estimate and live eBay listings to compare</th><td><span class="yes" aria-hidden="true"></span><span class="sr-only">Included</span></td><td><span class="yes" aria-hidden="true"></span><span class="sr-only">Included</span></td></tr>
+              <tr><th scope="row">Buy or skip, and profit after fees</th><td><span class="yes" aria-hidden="true"></span><span class="sr-only">Included</span></td><td><span class="yes" aria-hidden="true"></span><span class="sr-only">Included</span></td></tr>
+              <tr><th scope="row">Listing drafts, inventory and share cards</th><td><span class="yes" aria-hidden="true"></span><span class="sr-only">Included</span></td><td><span class="yes" aria-hidden="true"></span><span class="sr-only">Included</span></td></tr>
+              <tr><th scope="row">Fix the name</th><td>Limited</td><td>Included</td></tr>
+              <tr><th scope="row">Sourcing trips: scan a shelf</th><td class="off">Pro only</td><td><span class="yes" aria-hidden="true"></span><span class="sr-only">Included</span></td></tr>
+              <tr><th scope="row">Haul mode</th><td class="off">Pro only</td><td><span class="yes" aria-hidden="true"></span><span class="sr-only">Included</span></td></tr>
+              <tr><th scope="row">Reseller Books</th><td class="off">Pro only</td><td><span class="yes" aria-hidden="true"></span><span class="sr-only">Included</span></td></tr>
+            </tbody>
+          </table>
+        </div>
+        <p class="pro-note">Pro is billed weekly or yearly. Prices are shown in the app before you buy.</p>
+      </div>
+    </section>
+
+    <section class="section" id="honest">
+      <div class="wrap">
+        <div class="note">
+          <h2>The <span class="mint">honest</span> part</h2>
+          <div class="body">
+            <p>Identifications, prices and profit are estimates and may be wrong. Asking prices are what sellers ask, not what items sell for. Check condition, comparable sales and your actual marketplace fees before buying or listing.</p>
+            <p>Profit excludes your time and income tax. Flipworthy is not affiliated with eBay or the marketplaces it references.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="faq">
+      <div class="wrap">
+        <div class="section-head">
+          <h2>Quick <span class="mint">answers</span></h2>
+        </div>
+        <div class="faq">
+          <article>
+            <h3>Do I need an account?</h3>
+            <p>No. No account or sign-in is required.</p>
+            <a class="more" href="support.html#free-and-pro">Free analyses and Pro</a>
+          </article>
+          <article>
+            <h3>Where do my photos and inventory go?</h3>
+            <p>Photos are sent for analysis only after you allow it, and our application server does not store them. Your saved inventory stays on your phone.</p>
+            <a class="more" href="support.html#my-data">Where your data lives</a>
+          </article>
+          <article>
+            <h3>How do I cancel Pro?</h3>
+            <p>Manage or cancel in your Apple Account settings. Purchases and refunds are handled by Apple.</p>
+            <a class="more" href="support.html#subscription">Subscribe, restore or cancel</a>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="get">
+      <div class="wrap">
+        <div class="cta-card">
+          <img class="app-icon" src="assets/icon-96.png" width="72" height="72" loading="lazy" alt="">
+          <h2>Found something at the <span class="mint">thrift store?</span></h2>
+          <p class="lead">Scan it for an AI estimate, live eBay listings to compare and a <span class="nw">buy-or-skip</span> call.</p>
+          <a class="badge" href="https://apps.apple.com/app/id6805122398" rel="noopener"><img src="assets/app-store-badge.svg" width="168" height="56" loading="lazy" decoding="async" alt="Download on the App Store"></a>
+          <p class="cta-note">Try three analyses free, without an account.</p>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap">
+      <div class="foot-top">
+        <a class="brand" href="./" aria-label="Flipworthy home">
+          <img src="assets/icon-96.png" width="36" height="36" loading="lazy" decoding="async" alt="Flipworthy app icon">
+          <span>Flipworthy</span>
+        </a>
+        <nav class="foot-nav" aria-label="Footer">
+          <a href="privacy.html">Privacy</a>
+          <a href="terms.html">Terms</a>
+          <a href="support.html">Support</a>
+          <a href="mailto:alder.lips@gmail.com">alder.lips@gmail.com</a>
+        </nav>
+      </div>
+      <p class="fine">Flipworthy is not affiliated with eBay, Poshmark, Mercari, Depop or Vinted. Marketplace names are used only to describe where you can sell. Flipworthy is not affiliated with, sponsored or endorsed by Discogs. Discogs is a trademark of Zink Media, LLC.</p>
+      <div class="foot-meta">
+        <a href="https://www.discogs.com" rel="noopener">Data provided by Discogs</a>
+        <span class="fine">© 2026 AlderSoft</span>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>
